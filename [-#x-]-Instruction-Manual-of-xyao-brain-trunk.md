@@ -26,7 +26,7 @@ notify -t 9:00 -w 1,5 该登记工时了
 
 
 ### _dice_
-`room & whisper` `everyone`
+`room` `everyone`
 
 掷骰子。
 返回1到6点。成绩默认保留30分钟。
