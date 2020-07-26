@@ -11,12 +11,16 @@
 `room & whisper` `everyone`
 
 设置提醒。
+私聊发送的指令，将会在私聊窗口提醒，而群组内发送的指令在群组内 @ 发送者提醒。
 
 ``` bash
-# 将当前的群组与 ID 为 FZJGITKH239 的 JIRA 项目绑定起来
-bind-project FZJGITKH239
+# 30 分钟后提醒我喝水
+notify -d 30 hey，你该喝水了！
 
-# 解绑当前群组与 JIRA 项目之间的关联
-bind-project -u
+# 到 10：30 提醒我参加会议
+notify -t 10:30 该去开会了！
+
+# 每周一和周五9：00提醒我登录工时日志
+notify -t 9:00 -w 1,5 该登记工时了
 
 ```
